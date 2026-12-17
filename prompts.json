@@ -1,0 +1,38 @@
+{
+ "code": [
+  {
+   "id": "C1",
+   "text": "Write a complete Python module that implements a thread-safe LRU cache with per-entry TTL, a decorator, and pytest unit tests. Output only code."
+  },
+  {
+   "id": "C2",
+   "text": "Write a complete Python command line tool that reads a CSV file, infers the type of each column, prints summary statistics per column, and can write the result as JSON. Include argparse, type hints, docstrings and pytest tests. Output only code."
+  },
+  {
+   "id": "C3",
+   "text": "Write a TypeScript implementation of an event emitter with typed events, once-listeners, async listeners and error isolation, then write vitest tests for it. Output only code."
+  },
+  {
+   "id": "C4",
+   "text": "Write a C++17 header-only fixed-size thread pool with futures, graceful shutdown and an example main function that sums a large vector in parallel. Output only code."
+  }
+ ],
+ "prose": [
+  {
+   "id": "P1",
+   "text": "Explain in detail how a transformer language model generates text, covering attention, the KV cache and sampling. Write several paragraphs."
+  },
+  {
+   "id": "P2",
+   "text": "Write a detailed comparison of TCP and QUIC for a reader who knows basic networking. Cover handshakes, loss recovery, streams, migration and deployment problems."
+  },
+  {
+   "id": "P3",
+   "text": "Explain the causes and the course of the 1929 stock market crash and list the main policy responses, in several paragraphs followed by a numbered list of facts."
+  },
+  {
+   "id": "P4",
+   "text": "Describe how a modern CPU executes an instruction, from fetch to retirement. Cover branch prediction, out-of-order execution, caches and memory ordering."
+  }
+ ]
+}

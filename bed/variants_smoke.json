@@ -1,0 +1,4 @@
+{"variants": [
+  {"name": "B", "server": ["--lora", "{lora}"], "lora_scale": 0.0},
+  {"name": "O", "server": ["--lora", "{lora}"], "lora_scale": 1.0}
+]}
