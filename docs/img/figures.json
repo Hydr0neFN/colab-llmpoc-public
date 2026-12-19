@@ -1,0 +1,20 @@
+{
+  "_note": "Labels copied from README.md and the module docstrings of k1_llama.py, k2_strata.py, k3_think.py, k9_quant.py. This repo holds no measured results, so the figure shows the design of the benchmarks, not numbers.",
+  "grid": {
+    "title": "k1_llama.py and k2_strata.py: one grid per server (llama.cpp, Strata)",
+    "columns": ["1 request", "4 requests", "8 requests"],
+    "rows": ["no draft", "MTP", "DFlash2"],
+    "prompt_sets": ["code", "prose"]
+  },
+  "k3": {
+    "title": "k3_think.py",
+    "levels": ["thinking off", "thinking low", "thinking on"],
+    "tasks": ["Polyglot Python", "HumanEval+"],
+    "metrics": "pass rate, time"
+  },
+  "k9": {
+    "title": "k9_quant.py",
+    "levels": ["UD-IQ2_XXS (reference)", "Q3 quants", "Q4 quants"],
+    "metrics": "KLD, pass rate"
+  }
+}
